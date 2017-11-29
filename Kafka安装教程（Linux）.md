@@ -10,10 +10,10 @@
 * 2 设置环境变量
 * vi /etc/profile
 * 最后一行插入
-       `JAVA_HOME=/deploy/jdk`
-       `CLASSPATH=$JAVA_HOME/lib/`
-       `PATH=$PATH:$JAVA_HOME/bin`
-       `export PATH JAVA_HOME CLASSPATH`
+JAVA_HOME=/deploy/jdk
+CLASSPATH=$JAVA_HOME/lib/
+PATH=$PATH:$JAVA_HOME/bin
+export PATH JAVA_HOME CLASSPATH
 * source /etc/profile
 
 ## 三、安装Zookeeper
