@@ -36,8 +36,8 @@
 * 1 设置环境变量
 * vi /etc/profile
 *       最后一行插入
-*       KAFKA_HOME=/deploy/kafka_2.11-0.9.0.1
-*       PATH=$PATH:$KAFKA_HOME/bin
+KAFKA_HOME=/deploy/kafka_2.11-0.9.0.1
+PATH=$PATH:$KAFKA_HOME/bin
 * 2 修改配置文件
 * cd /opt/kafka_2.11-0.9.0.1/config
 * vi server.properties（根据需要配置，默认也可）
