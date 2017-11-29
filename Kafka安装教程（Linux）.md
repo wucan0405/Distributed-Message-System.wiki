@@ -53,7 +53,7 @@
 *   cp -r kafka/* kafka2
 * 修改配置文件
 *   vi server.properties
-*     broker.id=1
-*     port=9093 //端口号要与其他同主机的实例不同
+1. broker.id=1
+1. port=9093 //端口号要与其他同主机的实例不同
 * 开启服务（后台执行）
 *   bin/kafka-server-start.sh config/server.properties&
