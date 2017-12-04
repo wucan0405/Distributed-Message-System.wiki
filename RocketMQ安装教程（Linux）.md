@@ -2,6 +2,8 @@
 * alibaba-rocketmq.tar.gz
 ## 解压
 * tar -zxvf alibaba-rocketmq.tar.gz
+## 设置执行权限
+* chmod +x  ./alibaba-rocketmq/bin/*
 ## 调整内存（一般测试环境内存较小，建议修改内存配置）
 * 修改xml文件
 * cd bin
